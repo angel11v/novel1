@@ -4,5 +4,14 @@
 #EXTINF:- 1, canal 10 NI
 https://d2t02iqeqc7hla.cloudfront.net/0_2/index.m3u8
 
-#EXTINF:- 1, canal 8 NI
+#EXTINF:- 2, canal 8 NI
 https://5ca3e84a76d30.streamlock.net/tn8/videotn8/chunklist_w1072739627.m3u8
+
+#EXTINF:- 3, canal 4 NI
+https://cdndirector.dailymotion.com/cdn/live/video/x7rwv8c.m3u8?sec=2qvaV1rEdHzTn2NHceT81P-Xwfj1Pi1S1rNw8SPC6o8w3pWVUD_FFog3bR1UbuK8A7HhtX6kjHDRR_VBimhPuOktEpeQPHYW1llmrAS4WpZDzDCljGRQImArpZSN8f3b
+
+#EXTINF:- 1, canal 6 NI
+https://cdndirector.dailymotion.com/cdn/live/video/xaka1oy.m3u8?sec=TOxqFlFXB07POqmAYqgxa22a42epQT3-vtBFxPVUel-rwNqvgUCukz3_YJvbK8HXjqaHNmLEkX_vm8A2RuzVJlzCEDLAMalWv2Gjn7ifSMSPpl4AM57B-j5SqeESB6NY
+
+#EXTINF:- 1, canal 13 NI
+https://cdn.vivamediosni.com/master_viva.m3u8
